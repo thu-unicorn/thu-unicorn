@@ -7,6 +7,6 @@ I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. M
 
 <p align="center">
   <img src="assets/tsinghua-campus.png" width="570" alt="THU pixel art: a student with a book by Tsinghua University's Old Gate and a pair of trees">
+  <br>
+  <strong>自强不息，厚德载物</strong>
 </p>
-
-<p align="center"><strong>自强不息，厚德载物</strong></p>
