@@ -1,7 +1,7 @@
-# Yunghwei Lai
-
-[![Personal Website](https://img.shields.io/badge/Website-Yunghwei%20Lai-7D50A3?style=plastic&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BCiAgPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iOSIvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4Ii8%2BCjwvc3ZnPg%3D%3D)](https://thu-unicorn.github.io/)
-[![Google Scholar](https://img.shields.io/badge/Papers-Google%20Scholar-4074C0?style=plastic&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Npbq6DIAAAAJ&hl=en)
+<p align="center">
+  <a href="https://thu-unicorn.github.io/"><img src="https://img.shields.io/badge/Website-Yunghwei%20Lai-7D50A3?style=plastic&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMi4yIj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8%2BCiAgPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSI0IiByeT0iOSIvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4Ii8%2BCjwvc3ZnPg%3D%3D" alt="Personal Website"></a>
+  <a href="https://scholar.google.com/citations?user=Npbq6DIAAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Papers-Google%20Scholar-4074C0?style=plastic&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a>
+</p>
 
 I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. My research focuses on **AI for medicine**, **LLM agents**, and **human–AI interaction**. I build and evaluate agents for clinical conversations and patient simulation.
 
