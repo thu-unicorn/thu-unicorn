@@ -5,7 +5,7 @@
 
 I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. My research focuses on **AI for medicine**, **LLM agents**, and **human–AI interaction**.
 
-I use reinforcement learning and patient simulation to study how clinical agents decide what to ask next when evidence is incomplete.
+My work spans interactive clinical agents, synthetic patient simulation, and immersive medical training.
 
 <p align="center">
   <img src="assets/tsinghua-campus.png" width="570" alt="THU pixel art: a student with a book by Tsinghua University's Old Gate and a pair of trees">
