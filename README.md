@@ -4,7 +4,6 @@
 </p>
 
 I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. My research focuses on **AI for medicine**, **LLM agents**, and **human–AI interaction**.
-
 My work spans interactive clinical agents, synthetic patient simulation, and immersive medical training.
 
 <p align="center">
