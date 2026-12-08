@@ -3,7 +3,9 @@
   <a href="https://scholar.google.com/citations?user=Npbq6DIAAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Papers-Google%20Scholar-4074C0?style=plastic&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a>
 </p>
 
-I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. My research focuses on **AI for medicine**, **LLM agents**, and **human–AI interaction**. I build and evaluate agents for clinical conversations and patient simulation.
+I'm a Ph.D. student in Computer Science and Technology at Tsinghua University. My research focuses on **AI for medicine**, **LLM agents**, and **human–AI interaction**.
+
+I study how clinical agents decide what to ask next when evidence is incomplete and how they adapt their questions as a consultation unfolds. My work combines reinforcement learning with patient simulators that model how people disclose information, so I can evaluate both diagnostic accuracy and the quality of the dialogue.
 
 <p align="center">
   <img src="assets/tsinghua-campus.png" width="570" alt="THU pixel art: a student with a book by Tsinghua University's Old Gate and a pair of trees">
